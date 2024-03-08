@@ -23,4 +23,18 @@ other.
 * Link distributed in 2 Messenger groups: CogSci students & CogSci 22/23
 * Survey was open 30.05-7.06.2023
 * 22 full responses
-* Names given in the survey were anonymised by hashing
+* Names given in the survey were anonymised by hashing (since we asked for full name and surname and we wanted to assure, during the network modelling we won't be aware who is who)
+ 
+## Survey questions
+1. What’s your name and surname?
+2. Which year student are you?
+3. What is your native language?
+4. Please list all the people (name and surname or initial) you had direct contact with in the last two weeks. (direct contact = you talked in
+5. person, via any messaging app or participated in a group discussion together with the person)
+6. Which of the means of communication you use to contact your classmates? 
+a)talking in person
+b) phone (calls or texts)
+c) messenger
+d) discord
+e) email
+f) other - please indicate
