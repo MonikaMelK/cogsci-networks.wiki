@@ -44,3 +44,4 @@ Two models were created:
 2. Showing the network of students who filled the survey and provided information about their native language and whether they have studied undergraduate
 cognitive science at the University of Warsaw
 
+All mentioned students
