@@ -32,9 +32,15 @@ other.
 4. Please list all the people (name and surname or initial) you had direct contact with in the last two weeks. (direct contact = you talked in
 5. person, via any messaging app or participated in a group discussion together with the person)
 6. Which of the means of communication you use to contact your classmates? 
-a)talking in person
-b) phone (calls or texts)
-c) messenger
-d) discord
-e) email
-f) other - please indicate
+* talking in person
+* phone (calls or texts)
+* messenger
+* discord
+* email
+* other - please indicate
+
+# Models and metrics
+Two models were created:
+1. Showing the network of all students mentioned in the survey
+2. Showing the network of students who filled the survey and provided information about their native language and whether they have studied undergraduate
+cognitive science at the University of Warsaw
