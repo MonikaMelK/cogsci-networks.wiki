@@ -18,4 +18,9 @@ other.
 (previously established relations)
 ● Speaking Polish as native language vs. not using Polish
 
-
+# Survey info
+* Questionnaire prepared in Qualtrics
+* Link distributed in 2 Messenger groups: CogSci students & CogSci 22/23
+* Survey was open 30.05-7.06.2023
+* 22 full responses
+* Names given in the survey were anonymised by hashing
