@@ -14,9 +14,8 @@ Prior to gathering the data, there were 2 hypothesis, me and Ada (@) wanted to c
 1. Cognitive Science (K2) students are not evenly connected with each
 other.
 2. There are 2 aspects that support creating connections:
-● Having studied undergraduate cognitive science (K1)
-(previously established relations)
-● Speaking Polish as native language vs. not using Polish
+* Having studied undergraduate cognitive science (K1) (previously established relations)
+* Speaking Polish as native language vs. not using Polish
 
 # Survey info
 * Questionnaire prepared in Qualtrics
@@ -44,3 +43,4 @@ Two models were created:
 1. Showing the network of all students mentioned in the survey
 2. Showing the network of students who filled the survey and provided information about their native language and whether they have studied undergraduate
 cognitive science at the University of Warsaw
+
