@@ -236,49 +236,34 @@ Permutation p-value:p-value of 0.82 indicates that in the randomized networks (p
 
 Therefore, we do not have strong evidence to support the hypothesis that people who studied cog-sci BA (yes) tend to be more connected in the network.
 
-`# Define the hypothesis
+`Define the hypothesis
 hypothesis = "People speaking Polish as native language will be more connected"
 
-# Get the attributes for all nodes
 polish = nx.get_node_attributes(G, 'language')
 
-# Extract the subgraph of nodes who studied cog-sci BA (yes)
 polish_yes_nodes = [node for node, attr in polish.items() if attr == 'Polish']
 subgraph_polish_yes = G.subgraph(polish_yes_nodes)
 
-# Calculate the observed network measure (e.g., average degree)
 observed_measure = np.mean([G.degree[node] for node in subgraph_polish_yes])
 
-# Perform permutation test
 num_permutations = 1000
 permutation_measures = []
 
 for _ in range(num_permutations):
-    # Randomly shuffle the attribute values while keeping the network structure intact
     shuffled_polish = np.random.permutation(list(polish.values()))
     shuffled_polish_dict = {node: attr for node, attr in zip(G.nodes(), shuffled_polish)}
 
-    # Create a shuffled network based on the shuffled attribute values
     shuffled_network = nx.Graph(G)
     nx.set_node_attributes(shuffled_network, shuffled_polish_dict, 'language')
 
-    # Extract the subgraph of nodes who studied cog-sci BA (yes) in the shuffled network
     shuffled_polish_yes_nodes = [node for node, attr in shuffled_network.nodes(data=True) if
                              'language' in attr and attr['language'] == 'Polish']
     shuffled_subgraph_polish_yes = shuffled_network.subgraph(shuffled_polish_yes_nodes)
 
-    # Calculate the measure for the shuffled subgraph
-
     shuffled_measure = np.mean([shuffled_network.degree[node] for node in shuffled_subgraph_polish_yes])
     permutation_measures.append(shuffled_measure)
 
-# Calculate p-value
-p_value = np.mean(np.array(permutation_measures) >= observed_measure)
-
-# Print the results
-print(f"Hypothesis: {hypothesis}")
-print(f"Observed measure: {observed_measure}")
-print(f"Permutation p-value: {p_value}")`
+p_value = np.mean(np.array(permutation_measures) >= observed_measure)`
 
 Observed measure: The observed measure of 9.533 suggests that there is a higher level of connectivity within the subgraph of nodes who speak Polish as their native language in the original network.
 
