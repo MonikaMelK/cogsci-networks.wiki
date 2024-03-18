@@ -52,10 +52,13 @@ The analysis was devided into 3 parts:
 # Results
 
 1. Large network
-<img of network of cog sci students>
+
+![cpm2_230611_large_network_1](https://github.com/MonikaMelK/cogsci-networks/assets/77021521/f7b88ab0-9aa8-42f6-8a1b-2232bb9d2716)
 
 2. Subnetwork
-<img of subnetwork of cog sci students>
+
+![cpm2_230611_network_kawai_kanawa_labels](https://github.com/MonikaMelK/cogsci-networks/assets/77021521/19e2a54e-d5a9-4baf-98d2-cbe6d551a3db)
+
 
 **Density**
 The ratio of actual edges in the network to all possible edges in the network. A density value close to 1 indicates a highly connected network, while a value close to 0 indicates a sparsely connected network.
@@ -229,4 +232,13 @@ No. of iterations: 10
 ![ab5e9a-230612-it-3](https://github.com/MonikaMelK/cogsci-networks/assets/77021521/ff43b3d4-feeb-4b8e-8b30-be790f7fe5b3)
 ![ab5e9a-230612-it-4](https://github.com/MonikaMelK/cogsci-networks/assets/77021521/c040b3e7-4bf4-4476-975b-5a67272f5937)
 
+Name: c5e3a5 | Eigenvector Centrality: 0.23
+No. of iterations: 10
+![c5e3a5-230612-it-1](https://github.com/MonikaMelK/cogsci-networks/assets/77021521/c63b4444-4ffc-43d1-871c-3548ec1969a7)
+![c5e3a5-230612-it-2](https://github.com/MonikaMelK/cogsci-networks/assets/77021521/42143e0a-4c57-479a-8467-e9dbeabb088a)
+![c5e3a5-230612-it-3](https://github.com/MonikaMelK/cogsci-networks/assets/77021521/93067284-38c3-45e6-aef0-83a012f43883)
+![c5e3a5-230612-it-4](https://github.com/MonikaMelK/cogsci-networks/assets/77021521/0cf7efea-d765-446c-9063-318614ac5470)
+![c5e3a5-230612-it-5](https://github.com/MonikaMelK/cogsci-networks/assets/77021521/3eae122b-bd95-46d3-8372-b68e91a05d7a)
+![c5e3a5-230612-it-9](https://github.com/MonikaMelK/cogsci-networks/assets/77021521/03685636-d8c4-4845-8937-289b12f00609)
+As we see, even after 9 interations, information haven't reached one node.
 
