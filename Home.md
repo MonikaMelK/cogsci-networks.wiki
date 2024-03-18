@@ -74,12 +74,12 @@ In social networks, the clustering coefficient can provide insights into the pre
 
 1.Large network
 
-<img of clustering coefficient disitribution>
+![cpm2_230611_clustering_coefficient](https://github.com/MonikaMelK/cogsci-networks/assets/77021521/ce20b36f-0e99-4862-8935-33d7fcda5f59)
 An average clustering coefficient of 0.40 indicates a relatively high level of clustering or local connectivity in the network. On average 40% of possible connections between the neigbhors of a node are present in the network. Overall, it means a tendency for the nodes to form tightly interconnected clusters.
 
 2. Subnetwork
 
-<img of clustering coefficient disitribution>
+![cpm2_230611_clutering_coffecient_distribution](https://github.com/MonikaMelK/cogsci-networks/assets/77021521/2c8e0efa-241c-4b0d-b6a0-e16955e2ec01)
 An average clustering coefficient of 0.7 indicates a relatively high level of clustering or local connectivity in the network. On average 70% of possible connections between the neigbhors of a node are present in the network. Overall, it means a tendency for the nodes to form tightly interconnected clusters.
 
 
@@ -101,12 +101,12 @@ Degree distribution refers to the probability distribution of the degrees (numbe
 
 1.Large network
 
-<img of degree distribution>
+![cpm2_230611_degree_distributin](https://github.com/MonikaMelK/cogsci-networks/assets/77021521/ceb486fa-f05a-406e-acbd-7af97012c3b8)
 Number of nodes: 45 Number of edges: 203 Average degree is the average number of connections per node in the network. In this network each individual has approximately 9 contacts. Skwed distribution
 
 2. Subnetwork
 
-<img of degree distribution>
+![cpm2_230611_degree_distribution](https://github.com/MonikaMelK/cogsci-networks/assets/77021521/29b5d20b-2e0e-4ce1-825c-3d8dbdde85a6)
 Number of nodes: 22 Number of edges: 116 Average degree is the average number of connections per node in the network. In this network each individual has approximately 10.5 contacts
 
 
@@ -128,45 +128,46 @@ The larger the node size, the higher the betweenness centrality of the node, ind
 
 1. Large network
 
-<img of network based on betweenness centrality>
+![cpm2_230611_2_betweeness_centrality_labels](https://github.com/MonikaMelK/cogsci-networks/assets/77021521/0970edfc-9b34-44d0-9a71-8468a203085d)
 
 2. Subnetwork
 
-<img of network based on betweenness centrality>
+![cpm2_230611_betweenness_centrality](https://github.com/MonikaMelK/cogsci-networks/assets/77021521/0a2dff6a-b786-401b-8972-5cc31dc5dd43)
 
 
 **Degree Centrality:**
 
 1. Large network
 
-<img of network based on network degree centrality>
+![cpm2_230611_2_degree_centrality_colored](https://github.com/MonikaMelK/cogsci-networks/assets/77021521/eda29245-210b-4759-8ac1-8cf2050f37f9)
 
 2. Subnetwork
 
-<img of network based on network degree centrality>
+![cpm2_230611_network_degree_centrality](https://github.com/MonikaMelK/cogsci-networks/assets/77021521/b6f0f891-afd7-41e6-b7cc-48538fc11449)
 
 
 **Closeness Centrality:**
 
 1. Large network
 
-<img of network based on network on closeness centrality>
+![cpm2_230611_2_closseness_centrality_colored](https://github.com/MonikaMelK/cogsci-networks/assets/77021521/e8fd5465-d267-497c-8fb1-6dfe83248a47)
 
 2. Subnetwork
 
-<img of network based on network on closeness centrality>
+![cpm2_230611_closeness_centrality](https://github.com/MonikaMelK/cogsci-networks/assets/77021521/65f52a61-9461-416c-b03a-16cd07561add)
 
 
 ## Modularity
+
 Modularity is a measure of relative density in your network: a community (called a module or modularity class) has high density relative to other nodes within its module but low density with those outside. Modularity gives you an overall score of how fractious your network is, and that score can be used to partition the network and return the individual communities.
 
 1. Large network
 
-<img of network based on modularity Group>
+![cpm2_230611_modularity](https://github.com/MonikaMelK/cogsci-networks/assets/77021521/11a49cb5-806d-4180-8dde-46d17ebdfeb5)
 
 2. Subnetwork
 
-<img of network based on modularity Group>
+![cpm2_230611_modularity](https://github.com/MonikaMelK/cogsci-networks/assets/77021521/e7b97554-ec8e-4a51-9ad9-12b593f71b93)
 
 # Hypotheses
 
@@ -178,7 +179,7 @@ other.
 * Speaking Polish as native language vs. not using Polish
 
 Based on subnetwork:
-<img of network based on modularity group with large legend>
+![xxxhypothesis-](https://github.com/MonikaMelK/cogsci-networks/assets/77021521/91b129c8-fe64-49a5-8cf3-832f9e0ce40f)
 
 Hypothesis:
 
@@ -187,7 +188,7 @@ Based on our initial observations, we posed a hypothesis that Cognitive Science 
 Having studied undergraduate cognitive science (K1)
 Speaking Polish as native language / speaking mostly English
 
-<img of network based on community>
+![cpm2_230611_community](https://github.com/MonikaMelK/cogsci-networks/assets/77021521/45743c67-0328-422e-b680-f9e49b3c5bbb)
 
 
 1. hypothesis = "People who studied cog-sci BA (yes) will be more connected"
