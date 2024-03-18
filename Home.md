@@ -186,49 +186,8 @@ Speaking Polish as native language / speaking mostly English
 
 <img of network based on community>
 
-`# Define the hypothesis
-hypothesis = "People who studied cog-sci BA (yes) will be more connected"
 
-# Get the attributes for all nodes
-language = nx.get_node_attributes(G, 'language')
-cog_sci_ba = nx.get_node_attributes(G, 'cog1')
-
-# Extract the subgraph of nodes who studied cog-sci BA (yes)
-ba_yes_nodes = [node for node, attr in cog_sci_ba.items() if attr == 'Yes']
-subgraph_ba_yes = G.subgraph(ba_yes_nodes)
-
-# Calculate the observed network measure (e.g., average degree)
-observed_measure = np.mean([G.degree[node] for node in subgraph_ba_yes])
-
-# Perform permutation test
-num_permutations = 1000
-permutation_measures = []
-
-for _ in range(num_permutations):
-    # Randomly shuffle the attribute values while keeping the network structure intact
-    shuffled_ba = np.random.permutation(list(cog_sci_ba.values()))
-    shuffled_ba_dict = {node: attr for node, attr in zip(G.nodes(), shuffled_ba)}
-
-    # Create a shuffled network based on the shuffled attribute values
-    shuffled_network = nx.Graph(G)
-    nx.set_node_attributes(shuffled_network, shuffled_ba_dict, 'cog_sci_ba')
-
-    # Extract the subgraph of nodes who studied cog-sci BA (yes) in the shuffled network
-    shuffled_ba_yes_nodes = [node for node, attr in shuffled_network.nodes(data=True) if 'cog_sci_ba' in attr and attr['cog_sci_ba'] == 'Yes']
-    shuffled_subgraph_ba_yes = shuffled_network.subgraph(shuffled_ba_yes_nodes)
-
-    # Calculate the measure for the shuffled subgraph
-    shuffled_measure = np.mean([shuffled_network.degree[node] for node in shuffled_subgraph_ba_yes])
-    permutation_measures.append(shuffled_measure)
-
-# Calculate p-value
-p_value = np.mean(np.array(permutation_measures) >= observed_measure)
-
-# Print the results
-print(f"Hypothesis: {hypothesis}")
-print(f"Observed measure: {observed_measure}")
-print(f"Permutation p-value: {p_value}")`
-
+1. hypothesis = "People who studied cog-sci BA (yes) will be more connected"
 
 Observed measure: The observed measure of 9.0 suggests that there are 9 connections within the subgraph of nodes who studied cog-sci BA (yes) in the original network.
 
@@ -236,37 +195,38 @@ Permutation p-value:p-value of 0.82 indicates that in the randomized networks (p
 
 Therefore, we do not have strong evidence to support the hypothesis that people who studied cog-sci BA (yes) tend to be more connected in the network.
 
-`Define the hypothesis
-hypothesis = "People speaking Polish as native language will be more connected"
 
-polish = nx.get_node_attributes(G, 'language')
-
-polish_yes_nodes = [node for node, attr in polish.items() if attr == 'Polish']
-subgraph_polish_yes = G.subgraph(polish_yes_nodes)
-
-observed_measure = np.mean([G.degree[node] for node in subgraph_polish_yes])
-
-num_permutations = 1000
-permutation_measures = []
-
-for _ in range(num_permutations):
-    shuffled_polish = np.random.permutation(list(polish.values()))
-    shuffled_polish_dict = {node: attr for node, attr in zip(G.nodes(), shuffled_polish)}
-
-    shuffled_network = nx.Graph(G)
-    nx.set_node_attributes(shuffled_network, shuffled_polish_dict, 'language')
-
-    shuffled_polish_yes_nodes = [node for node, attr in shuffled_network.nodes(data=True) if
-                             'language' in attr and attr['language'] == 'Polish']
-    shuffled_subgraph_polish_yes = shuffled_network.subgraph(shuffled_polish_yes_nodes)
-
-    shuffled_measure = np.mean([shuffled_network.degree[node] for node in shuffled_subgraph_polish_yes])
-    permutation_measures.append(shuffled_measure)
-
-p_value = np.mean(np.array(permutation_measures) >= observed_measure)`
+2. hypothesis = "People speaking Polish as native language will be more connected"
 
 Observed measure: The observed measure of 9.533 suggests that there is a higher level of connectivity within the subgraph of nodes who speak Polish as their native language in the original network.
 
 Permutation p-value: The permutation p-value of 0.951 indicates that in the randomized networks (permutations), the level of connectivity within the subgraph of nodes who speak Polish as their native language is greater than 0.05, so this is not sufficient to reject the null hypothesis. We cannot conclude that people speaking Polish are more connected in the network.
+
+# Flow of information
+
+https://towardsdatascience.com/social-network-analysis-from-theory-to-applications-with-python-d12e9a34c2c7
+
+Information diffusion process may resemble a viral spread of a disease. In the Independent Cascade model, each of the node’s active neighbors has a probabilistic and independent chance to activate the node.
+
+One node is set as "infected" and able to spread, in this case, the information. Because this social network edges are non directional, any node that is a neighbor of an "infected" node has an equal chance to receive, the information.
+
+Eigenvector centrality is a measure of the influence or importance of a node in a network. It assigns a score to each node based on the concept that connections to high-scoring nodes contribute more to the score of a node. Nodes with higher eigenvector centrality are considered more influential in the network.
+
+We decided to run 4 simulations, the choice of the first infected node was accordingly to its influence in the network. The measurement of which is the Eigenvector Cenrality.
+
+Name: 58a2a8 | Eigenvector Centrality: 0.25
+Name: c5e3a5 | Eigenvector Centrality: 0.23
+Name: 3c8058 | Eigenvector Centrality: 0.12
+Name: ab5e9a | Eigenvector Centrality: 0.30
+
+So to carry out the simulation, one node was chosen to observe the spread of information:
+
+Name: ab5e9a | Eigenvector Centrality: 0.30
+No. of iterations: 10
+
+![ab5e9a-230612-it-1](https://github.com/MonikaMelK/cogsci-networks/assets/77021521/41d7e196-af84-4214-ab5f-e01df35ca743)
+![ab5e9a-230612-it-2](https://github.com/MonikaMelK/cogsci-networks/assets/77021521/08527a17-0c45-48ca-8406-0a10010c3c66)
+![ab5e9a-230612-it-3](https://github.com/MonikaMelK/cogsci-networks/assets/77021521/ff43b3d4-feeb-4b8e-8b30-be790f7fe5b3)
+![ab5e9a-230612-it-4](https://github.com/MonikaMelK/cogsci-networks/assets/77021521/c040b3e7-4bf4-4476-975b-5a67272f5937)
 
 
