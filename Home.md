@@ -52,6 +52,9 @@ The analysis was devided into 3 parts:
 
 # Results
 
+1. Large network
+<img of network of cog sci students>
+
 ## Clustering coefficient
 The clustering coefficient is a measure of how interconnected or clustered the nodes in a network are. It quantifies the degree to which nodes in a network tend to form clusters or groups.
 
@@ -114,6 +117,27 @@ The larger the node size, the higher the betweenness centrality of the node, ind
 1. Large network
 
 <img of network based on network degree centrality>
+
+2. Subnetwork
+
+```
+
+**Closeness Centrality:**
+
+1. Large network
+
+<img of network based on network on closeness centrality>
+
+2. Subnetwork
+
+```
+
+## Modularity
+Modularity is a measure of relative density in your network: a community (called a module or modularity class) has high density relative to other nodes within its module but low density with those outside. Modularity gives you an overall score of how fractious your network is, and that score can be used to partition the network and return the individual communities.
+
+1. Large network
+
+<img of network based on modularity Group>
 
 2. Subnetwork
 
