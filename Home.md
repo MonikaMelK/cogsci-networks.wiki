@@ -44,4 +44,77 @@ Two models were created:
 2. Showing the network of students who filled the survey and provided information about their native language and whether they have studied undergraduate
 cognitive science at the University of Warsaw
 
-All mentioned students
+# Analysis
+The analysis was devided into 3 parts:
+1. Large network (all mentionned students)
+2. Subnetwork (students who filled survey)
+3. Simulation of propagation of information
+
+# Results
+
+## Clustering coefficient
+The clustering coefficient is a measure of how interconnected or clustered the nodes in a network are. It quantifies the degree to which nodes in a network tend to form clusters or groups.
+
+In social networks, the clustering coefficient can provide insights into the presence of social cohesion or cliques. It measures the likelihood that two neighbors of a node are also connected to each other. A higher clustering coefficient indicates a higher tendency for nodes to form clusters and for connections to be present among neighbors.
+
+1.Large network
+
+<img of clustering coefficient disitribution>
+An average clustering coefficient of 0.40 indicates a relatively high level of clustering or local connectivity in the network. On average 40% of possible connections between the neigbhors of a node are present in the network. Overall, it means a tendency for the nodes to form tightly interconnected clusters.
+
+2. Subnetwork
+
+```
+
+## Transitivity
+Transitivity is the structural measure. It shows how innterconnected a graphs in in terms of a ratio of actual possible connections. Transitivity is the ratio of all triangles over all possible triangles. A possible triangle exists when one person knows two people.
+
+1.Large network
+Triadic closure: 0.4934346924671735
+
+2. Subnetwork
+
+```
+
+## Degree distribution
+
+1.Large network
+
+Degree distribution refers to the probability distribution of the degrees (number of connections) of nodes in a network.
+Number of nodes: 45 Number of edges: 203 Average degree is the average number of connections per node in the network. In this network each individual has approximately 9 contacts. Skwed distribution
+
+2. Subnetwork
+
+```
+
+## Degree centrality
+
+Centrality measures are used to quantify the importance or influence of individual nodes within a network. They provide insights into the structural significance of nodes based on their connectivity and position within the network.
+
+There are several types of centrality measures, including:
+
+**Degree Centrality:** It measures the number of edges connected to a node. Nodes with higher degree centrality are more connected and influential within the network.
+
+**Betweenness Centrality:** It quantifies the extent to which a node lies on the shortest paths between other pairs of nodes. Nodes with higher betweenness centrality act as bridges or mediators in the network's information flow.
+
+**Closeness Centrality:** It measures how close a node is to all other nodes in the network. Nodes with higher closeness centrality can quickly access information from other nodes and have efficient communication.
+
+**Betweenness Centrality:**
+The larger the node size, the higher the betweenness centrality of the node, indicating its importance as a bridge in the network.
+1. Large network
+
+<img of network based on betweenness centrality>
+
+2. Subnetwork
+
+```
+
+**Degree Centrality:**
+
+1. Large network
+
+<img of network based on network degree centrality>
+
+2. Subnetwork
+
+```
